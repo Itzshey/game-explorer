@@ -61,5 +61,5 @@ You're all set! Enjoy exploring games! 🎮
 
  DATA FROM: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwien5WZ1_GXAxWhlZUCHcNUDzUQFnoECDEQAQ&url=https%3A%2F%2Frawg.io%2Ftldr&usg=AOvVaw1gb8Qk1eNI5ijADA946Tut&opi=89978449
 
-KEY NOTE : API IS CURRENTLY OFFLINE CURRENTLY WORKING ON IMPLEMENTING A NEW API!
+
    
