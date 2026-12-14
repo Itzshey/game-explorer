@@ -33,6 +33,12 @@ An interactive website that lets you search for your favorite video games and le
 
 ---
 
+## Design 🎨
+
+The UI was prototyped in Figma before development: [Game Explorer on Figma](https://www.figma.com/site/tnDkyeaYYC2mLrvUHQrchd/Game-Explorer?t=l2lF0cqGHlHQMwa1-1).
+
+---
+
 ## What I learned 📖
 
 This was my first project consuming an external API. It taught me how HTTP requests work and gave me a deeper understanding of how the frontend and backend communicate. I also learned a lot more about CSS and how to make pages interactive.
@@ -52,7 +58,7 @@ This was my first project consuming an external API. It taught me how HTTP reque
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (npm is included)
+- [Node.js](https://nodejs.org/) 18 or newer (npm is included)
 - A free API key from [RAWG](https://rawg.io/apidocs)
 
 ### Installation
@@ -78,7 +84,7 @@ This was my first project consuming an external API. It taught me how HTTP reque
 4. Configure your API key: copy `.env.example` to a new file named `.env` and add your key:
 
    ```
-   RAWG_API_KEY=your_key_here
+   API_KEY=your_key_here
    ```
 
    > 🔒 Never share or commit your API key. The `.env` file is listed in `.gitignore`.
@@ -88,7 +94,7 @@ This was my first project consuming an external API. It taught me how HTTP reque
 Start the server:
 
 ```bash
-node server.js
+npm start
 ```
 
 Then open [http://localhost:3000/home.html](http://localhost:3000/home.html) in your browser.
